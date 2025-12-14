@@ -1,0 +1,13 @@
+# Ігнорувати PyCharm/IDE файли
+.idea/
+# Ігнорувати середовища віртуалізації
+.venv*
+# Ігнорувати інші сусідні папки, які не є частиною цього репо
+../Books/
+../Date_Engineering/
+../Django*
+../FamilyCloud/
+../MasterSc/
+../Python/
+# Інше
+*.vcf
